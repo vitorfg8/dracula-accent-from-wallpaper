@@ -33,6 +33,10 @@ Reads an image or the first frame of a video and returns the closest color from 
   # Arch
   sudo pacman -S ffmpeg
   ```
+  To install FFmpeg on Fedora, follow the official RPM Fusion guides:
+  - https://rpmfusion.org/Configuration
+  - https://rpmfusion.org/Howto/Multimedia
+
 
 Pillow is installed automatically into an isolated venv on the first run:
 
